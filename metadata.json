@@ -1,0 +1,6 @@
+{
+  "name": "CampusSaathi AI",
+  "description": "Minute BUDDY — Professional Multi-College Complaint Management Platform with Normal & Quick Complaint Workflows, Automatic Escalation Engine, and Student Verification",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
